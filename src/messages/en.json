@@ -1,0 +1,186 @@
+{
+  "Navbar": {
+    "projects": "Projects",
+    "journal": "Journal"
+  },
+
+  "Hero": {
+  "availability": "Building digital products",
+  "roles": {
+    "fullStack": "Full-Stack TypeScript Engineer",
+    "product": "Product Engineering",
+    "platform": "Platform Development"
+  },
+  "discover": "Discover my work",
+  "portraitAlt": "Portrait of Kelly Josue Akplogan"
+},
+
+"About": {
+  "label": "01 — ABOUT",
+  "headingLine1": "Beyond code.",
+  "headingLine2": "Building products.",
+  "description": "I build and operate digital products end to end, from thoughtful React interfaces and backend APIs to testing, deployment automation, and production-ready systems.",
+  "secondaryDescription": "My focus is on building reliable, scalable, and user-centered software that solves real problems.",
+  "location": "Based in Benin, GMT+1",
+  "availability": "Open to remote opportunities, long-term contracts, and international collaboration.",
+  "contact": "Get in touch"
+},
+
+"GitHubActivity": {
+  "openSource": "OPEN SOURCE",
+  "title": "GitHub Activity",
+  "sectionLabel": "OPEN SOURCE & DEVELOPMENT",
+  "description": "A live overview of my development activity, open-source work and favorite technologies.",
+  "unavailable": "GitHub data is temporarily unavailable.",
+  "avatarAlt": "{name} GitHub avatar",
+  "profileLabel": "GITHUB PROFILE",
+  "viewProfile": "View profile",
+  "repositories": "Repositories",
+  "followers": "Followers",
+  "following": "Following",
+  "technologyOverview": "TECHNOLOGY OVERVIEW",
+  "mostUsedLanguages": "Most Used Programming Languages",
+  "publicRepositories": "PUBLIC REPOSITORIES",
+  "noLanguageData": "No programming language data available yet.",
+  "yearlyContributions": "YEARLY CONTRIBUTIONS",
+  "contributionsFor": "Contributions for {year}",
+  "contributions": "contributions",
+  "contributionTooltip": "{count, plural, =0 {No contributions} one {# contribution} other {# contributions}} on {date}",
+  "less": "Less",
+  "more": "More"
+},
+
+"Projects": {
+  "label": "02 — SELECTED WORK",
+  "heading": "Projects",
+  "description": "A selection of products and technical projects I have worked on.",
+  "exploreAll": "Explore all projects",
+  "viewProject": "View live project",
+  "viewRepository": "View repository",
+  "aria": {
+    "liveProject": "View the {name} live project",
+    "githubProject": "View {name} on GitHub",
+    "repository": "GitHub repository for {name}"
+  },
+  "items": {
+    "luxstay": {
+      "category": "REAL ESTATE PLATFORM",
+      "description": "A digital real estate platform designed to simplify property discovery and create a more accessible rental experience.",
+      "imageAlt": "LuxStay project interface"
+    },
+    "cryptoelectro": {
+      "category": "E-COMMERCE · ELECTRONICS",
+      "description": "An electronics commerce experience combining product discovery, digital shopping and cryptocurrency-oriented payments.",
+      "imageAlt": "CryptoElectro AU project interface"
+    },
+    "pmOsonsOser": {
+      "category": "COMMERCE MARKETPLACE",
+      "description": "A commercial marketplace project built around the discovery and presentation of products and services.",
+      "imageAlt": "PM Osons Oser project interface"
+    },
+    "tradingea": {
+      "category": "ALGORITHMIC TRADING",
+      "description": "An automated trading project exploring algorithmic strategies and the Python and MetaTrader ecosystem.",
+      "imageAlt": "TradingEA project interface"
+    }
+  }
+},
+
+"Stack": {
+  "label": "03 — TECHNICAL EXPERTISE",
+  "heading": "My Stack",
+  "description": "Technologies and tools I use to build, design and develop digital products.",
+  "count": "{count} CATEGORIES",
+  "categories": {
+    "frontend": {
+      "title": "Frontend",
+      "description": "Building modern and responsive user interfaces."
+    },
+    "backend": {
+      "title": "Backend",
+      "description": "Developing server-side applications and APIs."
+    },
+    "tools": {
+      "title": "Tools & Workflow",
+      "description": "Tools that support my design and development workflow."
+    },
+    "other": {
+      "title": "Other Technologies",
+      "description": "Exploring automation and specialized technologies."
+    }
+  }
+},
+
+"Journal": {
+  "label": "04 — THOUGHTS & INSIGHTS",
+  "description": "Thoughts, ideas and insights about technology, product engineering and digital experiences.",
+  "viewAll": "View all articles",
+  "readArticle": "Read article"
+},
+
+"JournalArticle": {
+  "back": "Back to journal",
+  "previous": "PREVIOUS ARTICLE",
+  "next": "NEXT ARTICLE",
+  "backToJournal": "BACK TO JOURNAL",
+  "exploreAll": "Explore all articles",
+  "end": "END OF ARTICLE",
+  "more": "More thoughts"
+},
+
+"JournalPage": {
+  "metaTitle": "Journal | Josue Kelly Akplogan",
+  "metaDescription": "Thoughts and insights about product engineering, software development and digital experiences.",
+  "back": "Back to home",
+  "label": "THOUGHTS & INSIGHTS",
+  "heading": "The Journal",
+  "description": "A collection of thoughts, ideas and lessons from my journey through technology, design and product engineering.",
+  "allArticles": "ALL ARTICLES",
+  "posts": "POSTS",
+  "readArticle": "Read article"
+},
+
+"FAQ": {
+  "label": "FAQ",
+  "headingLine1": "Good questions.",
+  "headingLine2": "Straight answers.",
+  "description": "A few things you might want to know about my work and approach.",
+  "items": [
+    {
+      "question": "What kind of projects do you work on?",
+      "answer": "I build digital products, web applications, e-commerce platforms and custom software solutions. I focus on creating reliable, scalable and user-centered experiences."
+    },
+    {
+      "question": "What technologies do you use?",
+      "answer": "My main stack includes TypeScript, React, Next.js, Node.js and PostgreSQL. I also work with Python, PHP, React Native and tools such as Docker and Git."
+    },
+    {
+      "question": "Do you work on both frontend and backend?",
+      "answer": "Yes. I work across the full stack, from interface development and user experience to APIs, databases and backend architecture."
+    },
+    {
+      "question": "How do you approach a new project?",
+      "answer": "I start by understanding the problem, the users and the expected outcome. Then I define the technical approach, build iteratively, test the solution and refine it based on feedback."
+    },
+    {
+      "question": "Are you available for collaborations?",
+      "answer": "I'm open to interesting projects, technical collaborations and opportunities to build useful digital products with ambitious teams."
+    }
+  ]
+},
+
+"Footer": {
+  "eyebrow": "HAVE A PROJECT IN MIND?",
+  "headingLine1": "Let's build",
+  "headingLine2": "something meaningful.",
+  "contact": "Get in touch",
+  "role": "Full-Stack TypeScript Engineer",
+  "specialization": "Product Engineering · Platform Development",
+  "navigationLabel": "Footer navigation",
+  "projects": "Projects",
+  "journal": "Journal",
+  "about": "About",
+  "location": "Designed & built with care · Benin · GMT+1",
+  "backToTop": "Back to top"
+}
+}

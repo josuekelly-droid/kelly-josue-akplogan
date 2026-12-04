@@ -1,0 +1,188 @@
+{
+  "Navbar": {
+    "projects": "Projets",
+    "journal": "Journal"
+  },
+
+  "Hero": {
+  "availability": "Conçoit des produits numériques",
+  "roles": {
+    "fullStack": "Ingénieur Full-Stack TypeScript",
+    "product": "Ingénierie produit",
+    "platform": "Développement de plateformes"
+  },
+  "discover": "Découvrir mon travail",
+  "portraitAlt": "Portrait de Kelly Josue Akplogan"
+},
+
+"About": {
+  "label": "01 — À PROPOS",
+  "headingLine1": "Au-delà du code.",
+  "headingLine2": "Créer des produits.",
+  "description": "Je conçois et développe des produits numériques de bout en bout, des interfaces React soignées aux API backend, en passant par les tests, l'automatisation des déploiements et les systèmes prêts pour la production.",
+  "secondaryDescription": "Je me concentre sur la création de logiciels fiables, évolutifs et centrés sur l'utilisateur, qui répondent à des problèmes concrets.",
+  "location": "Basé au Bénin, GMT+1",
+  "availability": "Ouvert aux opportunités à distance, aux contrats à long terme et aux collaborations internationales.",
+  "contact": "Me contacter"
+},
+
+"GitHubActivity": {
+  "openSource": "OPEN SOURCE",
+  "title": "Activité GitHub",
+  "sectionLabel": "OPEN SOURCE & DÉVELOPPEMENT",
+  "description": "Un aperçu de mon activité de développement, de mes contributions open source et de mes technologies favorites.",
+  "unavailable": "Les données GitHub sont temporairement indisponibles.",
+  "avatarAlt": "Avatar GitHub de {name}",
+  "profileLabel": "PROFIL GITHUB",
+  "viewProfile": "Voir le profil",
+  "repositories": "Dépôts",
+  "followers": "Abonnés",
+  "following": "Abonnements",
+  "technologyOverview": "APERÇU TECHNOLOGIQUE",
+  "mostUsedLanguages": "Langages de programmation les plus utilisés",
+  "publicRepositories": "DÉPÔTS PUBLICS",
+  "noLanguageData": "Aucune donnée sur les langages de programmation pour le moment.",
+  "yearlyContributions": "CONTRIBUTIONS ANNUELLES",
+  "contributionsFor": "Contributions en {year}",
+  "contributions": "contributions",
+  "contributionTooltip": "{count, plural, =0 {Aucune contribution} one {# contribution} other {# contributions}} le {date}",
+  "less": "Moins",
+  "more": "Plus"
+},
+
+"Projects": {
+  "label": "02 — PROJETS SÉLECTIONNÉS",
+  "heading": "Projets",
+  "description": "Une sélection de produits et de projets techniques auxquels j'ai contribué.",
+  "exploreAll": "Explorer tous les projets",
+  "viewProject": "Voir le projet",
+  "viewRepository": "Voir le dépôt",
+  "aria": {
+    "liveProject": "Voir le projet {name}",
+    "githubProject": "Voir {name} sur GitHub",
+    "repository": "Dépôt GitHub de {name}"
+  },
+  "items": {
+    "luxstay": {
+      "category": "PLATEFORME IMMOBILIÈRE",
+      "description": "Une plateforme immobilière numérique conçue pour simplifier la recherche de biens et rendre l'expérience locative plus accessible.",
+      "imageAlt": "Interface du projet LuxStay"
+    },
+    "cryptoelectro": {
+      "category": "E-COMMERCE · ÉLECTRONIQUE",
+      "description": "Une expérience de commerce électronique spécialisée dans les produits électroniques, combinant découverte de produits, achats en ligne et paiements orientés cryptomonnaies.",
+      "imageAlt": "Interface du projet CryptoElectro AU"
+    },
+    "pmOsonsOser": {
+      "category": "MARKETPLACE COMMERCIALE",
+      "description": "Un projet de marketplace commerciale axé sur la découverte et la présentation de produits et de services.",
+      "imageAlt": "Interface du projet PM Osons Oser"
+    },
+    "tradingea": {
+      "category": "TRADING ALGORITHMIQUE",
+      "description": "Un projet de trading automatisé explorant les stratégies algorithmiques et l'écosystème Python et MetaTrader.",
+      "imageAlt": "Interface du projet TradingEA"
+    }
+  }
+},
+
+"Stack": {
+  "label": "03 — EXPERTISE TECHNIQUE",
+  "heading": "Ma Stack",
+  "description": "Les technologies et outils que j'utilise pour concevoir, développer et créer des produits numériques.",
+  "count": "{count} CATÉGORIES",
+  "categories": {
+    "frontend": {
+      "title": "Frontend",
+      "description": "Conception d'interfaces utilisateur modernes, fluides et responsives."
+    },
+    "backend": {
+      "title": "Backend",
+      "description": "Développement d'applications côté serveur et d'API."
+    },
+    "tools": {
+      "title": "Outils et workflow",
+      "description": "Les outils qui accompagnent mon processus de conception et de développement."
+    },
+    "other": {
+      "title": "Autres technologies",
+      "description": "Exploration de l'automatisation et de technologies spécialisées."
+    }
+  }
+},
+
+"Journal": {
+  "label": "04 — RÉFLEXIONS & IDÉES",
+  "description": "Réflexions, idées et perspectives autour de la technologie, de l'ingénierie produit et des expériences numériques.",
+  "viewAll": "Voir tous les articles",
+  "readArticle": "Lire l'article"
+},
+
+"JournalArticle": {
+  "back": "Retour au journal",
+  "previous": "ARTICLE PRÉCÉDENT",
+  "next": "ARTICLE SUIVANT",
+  "backToJournal": "RETOUR AU JOURNAL",
+  "exploreAll": "Explorer tous les articles",
+  "end": "FIN DE L'ARTICLE",
+  "more": "Plus de réflexions"
+},
+
+"JournalPage": {
+  "metaTitle": "Journal | Josue Kelly Akplogan",
+  "metaDescription": "Réflexions et perspectives sur l'ingénierie produit, le développement logiciel et les expériences numériques.",
+  "back": "Retour à l'accueil",
+  "label": "RÉFLEXIONS & IDÉES",
+  "heading": "Le Journal",
+  "description": "Une collection de réflexions, d'idées et d'apprentissages issus de mon parcours dans la technologie, le design et l'ingénierie produit.",
+  "allArticles": "TOUS LES ARTICLES",
+  "posts": "ARTICLES",
+  "readArticle": "Lire l'article"
+},
+
+"FAQ": {
+  "label": "FAQ",
+  "headingLine1": "De bonnes questions.",
+  "headingLine2": "Des réponses claires.",
+  "description": "Quelques informations utiles sur mon travail et ma manière d'aborder les projets.",
+  "items": [
+    {
+      "question": "Quels types de projets réalises-tu ?",
+      "answer": "Je développe des produits numériques, des applications web, des plateformes e-commerce et des solutions logicielles sur mesure. Je privilégie les expériences fiables, évolutives et centrées sur les utilisateurs."
+    },
+    {
+      "question": "Quelles technologies utilises-tu ?",
+      "answer": "Ma stack principale comprend TypeScript, React, Next.js, Node.js et PostgreSQL. Je travaille également avec Python, PHP, React Native et des outils comme Docker et Git."
+    },
+    {
+      "question": "Interviens-tu sur le frontend et le backend ?",
+      "answer": "Oui. Je travaille sur l'ensemble de la stack, de la création des interfaces et de l'expérience utilisateur aux API, bases de données et architectures backend."
+    },
+    {
+      "question": "Comment abordes-tu un nouveau projet ?",
+      "answer": "Je commence par comprendre le problème, les utilisateurs et les objectifs. Je définis ensuite l'approche technique, développe progressivement, teste la solution et l'améliore en fonction des retours."
+    },
+    {
+      "question": "Es-tu disponible pour des collaborations ?",
+      "answer": "Je suis ouvert aux projets intéressants, aux collaborations techniques et aux opportunités de créer des produits numériques utiles avec des équipes ambitieuses."
+    }
+  ]
+},
+
+"Footer": {
+  "eyebrow": "UN PROJET EN TÊTE ?",
+  "headingLine1": "Construisons",
+  "headingLine2": "quelque chose d'utile.",
+  "contact": "Me contacter",
+  "role": "Ingénieur Full-Stack TypeScript",
+  "specialization": "Ingénierie produit · Développement de plateformes",
+  "navigationLabel": "Navigation du pied de page",
+  "projects": "Projets",
+  "journal": "Journal",
+  "about": "À propos",
+  "location": "Conçu et développé avec soin · Bénin · GMT+1",
+  "backToTop": "Retour en haut"
+}
+}
+
+
