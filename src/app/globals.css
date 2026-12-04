@@ -497,7 +497,10 @@ button {
 }
 
 
-/* GitHub Activity */
+
+/* =========================================
+   GitHub Activity
+========================================= */
 
 .activity-section {
   width: min(1120px, calc(100% - 64px));
@@ -533,49 +536,380 @@ button {
   line-height: 1.8;
 }
 
-.activity-card {
-  margin-top: 48px;
+.activity-message {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* =========================================
+   Animated card border
+========================================= */
+
+@property --github-snake-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes github-snake-orbit {
+  from {
+    --github-snake-angle: 0deg;
+  }
+
+  to {
+    --github-snake-angle: 360deg;
+  }
+}
+
+.github-profile-card,
+.github-languages-card,
+.github-contributions-card,
+.github-pinned-card {
+  position: relative;
+  isolation: isolate;
+  margin-top: 24px;
   padding: 28px;
+  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
 }
 
-.activity-header,
-.activity-footer {
+.github-animated-card {
+  isolation: isolate;
+}
+
+.github-animated-card::before {
+  position: absolute;
+  z-index: 0;
+  inset: -1px;
+  padding: 1px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--github-snake-angle),
+    transparent 0deg,
+    transparent 260deg,
+    color-mix(in srgb, var(--accent) 18%, transparent) 285deg,
+    color-mix(in srgb, var(--accent) 70%, transparent) 315deg,
+    var(--accent) 330deg,
+    transparent 350deg,
+    transparent 360deg
+  );
+  content: "";
+  pointer-events: none;
+  animation: github-snake-orbit 10s linear infinite;
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+.github-animated-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   GitHub profile
+========================================= */
+
+.github-profile-main {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.github-avatar {
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.github-profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.github-profile-label,
+.github-card-note {
+  color: var(--muted);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.github-profile-info h3,
+.github-card-heading h3,
+.github-contributions-header h3 {
+  margin-top: 8px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+}
+
+.github-username {
+  display: inline-block;
+  margin-top: 3px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.github-profile-info p {
+  max-width: 520px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.github-view-link {
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 12px;
+  transition: opacity 0.2s ease;
+}
+
+.github-view-link:hover {
+  opacity: 0.7;
+}
+
+.github-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.github-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.github-stat + .github-stat {
+  padding-left: 25px;
+  border-left: 1px solid var(--border);
+}
+
+.github-stat-value {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 25px;
+  font-weight: 650;
+  letter-spacing: -0.05em;
+}
+
+.github-stat-label {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* =========================================
+   Pinned repositories
+========================================= */
+
+.github-pinned-card {
+  padding: 28px;
+}
+
+.github-card-heading,
+.github-contributions-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
 
-.activity-total {
-  display: block;
+.github-card-heading h3 {
+  font-size: 19px;
+}
+
+.github-pinned-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.github-pinned-repo {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--surface) 88%, var(--border));
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.github-pinned-repo:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 4%, var(--surface));
+}
+
+.github-pinned-repo-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent);
+}
+
+.github-pinned-repo-header > span:nth-child(2) {
+  overflow: hidden;
   font-family: var(--font-manrope), sans-serif;
-  font-size: 32px;
+  font-size: 13px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.github-pinned-arrow {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.github-pinned-repo:hover .github-pinned-arrow {
+  transform: translate(2px, -2px);
+  color: var(--accent);
+}
+
+.github-pinned-description {
+  display: -webkit-box;
+  min-height: 42px;
+  margin-top: 13px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.github-pinned-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+
+.github-pinned-language,
+.github-pinned-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+}
+
+.github-pinned-language {
+  color: var(--foreground);
+}
+
+.github-pinned-count svg {
+  opacity: 0.75;
+}
+
+/* =========================================
+   Programming languages
+========================================= */
+
+.language-bar {
+  display: flex;
+  width: 100%;
+  height: 9px;
+  margin-top: 28px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--border);
+}
+
+.language-bar span {
+  min-width: 2px;
+  transition: width 0.5s ease;
+}
+
+.language-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 30px;
+  margin-top: 25px;
+}
+
+.language-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+}
+
+.language-dot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.language-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.language-percentage {
+  color: var(--muted);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+}
+
+/* =========================================
+   Annual contributions
+========================================= */
+
+.contribution-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.contribution-total strong {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 30px;
   font-weight: 650;
   letter-spacing: -0.05em;
 }
 
-.activity-total-label {
-  display: block;
-  margin-top: 4px;
+.contribution-total span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 11px;
 }
 
-.activity-profile-link {
-  color: var(--accent);
-  font-size: 12px;
-  transition: opacity 0.2s ease;
-}
-
-.activity-profile-link:hover {
-  opacity: 0.7;
+.github-contributions-card .activity-scroll {
+  margin-top: 30px;
 }
 
 .activity-scroll {
-  margin-top: 32px;
   overflow-x: auto;
   padding-bottom: 8px;
 }
@@ -653,6 +987,10 @@ button {
 }
 
 .activity-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
   margin-top: 22px;
   color: var(--muted);
   font-family: var(--font-geist-mono), monospace;
@@ -671,11 +1009,9 @@ button {
   flex-basis: 11px;
 }
 
-.activity-message {
-  margin-top: 30px;
-  color: var(--muted);
-  font-size: 14px;
-}
+/* =========================================
+   Responsive
+========================================= */
 
 @media (max-width: 768px) {
   .activity-section {
@@ -683,212 +1019,10 @@ button {
     padding: 90px 0;
   }
 
-  .activity-card {
-    padding: 20px 16px;
-  }
-
-  .activity-header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .activity-footer {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
-
-
-/* GitHub profile */
-
-.github-profile-card,
-.github-languages-card,
-.github-contributions-card {
-  margin-top: 24px;
-  padding: 28px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
-}
-
-.github-profile-main {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
-
-.github-avatar {
-  width: 88px;
-  height: 88px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1px solid var(--border);
-}
-
-.github-profile-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.github-profile-label,
-.github-card-note {
-  color: var(--muted);
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 10px;
-  letter-spacing: 0.1em;
-}
-
-.github-profile-info h3,
-.github-card-heading h3,
-.github-contributions-header h3 {
-  margin-top: 8px;
-  font-family: var(--font-manrope), sans-serif;
-  font-size: 22px;
-  font-weight: 650;
-  letter-spacing: -0.045em;
-}
-
-.github-username {
-  display: inline-block;
-  margin-top: 3px;
-  color: var(--accent);
-  font-size: 12px;
-}
-
-.github-profile-info p {
-  max-width: 520px;
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.github-view-link {
-  flex-shrink: 0;
-  color: var(--accent);
-  font-size: 12px;
-}
-
-.github-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin-top: 28px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
-}
-
-.github-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.github-stat + .github-stat {
-  padding-left: 25px;
-  border-left: 1px solid var(--border);
-}
-
-.github-stat-value {
-  font-family: var(--font-manrope), sans-serif;
-  font-size: 25px;
-  font-weight: 650;
-  letter-spacing: -0.05em;
-}
-
-.github-stat-label {
-  color: var(--muted);
-  font-size: 11px;
-}
-
-/* Programming languages */
-
-.github-card-heading,
-.github-contributions-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.github-card-heading h3 {
-  font-size: 19px;
-}
-
-.language-bar {
-  display: flex;
-  width: 100%;
-  height: 9px;
-  margin-top: 28px;
-  overflow: hidden;
-  border-radius: 20px;
-  background: var(--border);
-}
-
-.language-bar span {
-  min-width: 2px;
-}
-
-.language-list {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px 30px;
-  margin-top: 25px;
-}
-
-.language-item {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 12px;
-}
-
-.language-dot {
-  width: 9px;
-  height: 9px;
-  flex-shrink: 0;
-  border-radius: 50%;
-}
-
-.language-name {
-  flex: 1;
-}
-
-.language-percentage {
-  color: var(--muted);
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 11px;
-}
-
-/* Annual contributions */
-
-.contribution-total {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 3px;
-}
-
-.contribution-total strong {
-  font-family: var(--font-manrope), sans-serif;
-  font-size: 30px;
-  font-weight: 650;
-  letter-spacing: -0.05em;
-}
-
-.contribution-total span {
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.github-contributions-card .activity-scroll {
-  margin-top: 30px;
-}
-
-@media (max-width: 768px) {
   .github-profile-card,
   .github-languages-card,
-  .github-contributions-card {
+  .github-contributions-card,
+  .github-pinned-card {
     padding: 20px 16px;
   }
 
@@ -932,11 +1066,54 @@ button {
     display: none;
   }
 
+  .github-pinned-grid {
+    grid-template-columns: 1fr;
+  }
+
   .language-list {
     grid-template-columns: 1fr;
   }
+
+  .activity-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
 
+@media (max-width: 420px) {
+  .github-profile-info h3 {
+    font-size: 19px;
+  }
+
+  .github-pinned-meta {
+    gap: 10px;
+  }
+
+  .github-pinned-repo {
+    padding: 15px;
+  }
+
+  .activity-legend {
+    gap: 4px;
+  }
+}
+
+/* =========================================
+   Accessibility
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .github-animated-card::before {
+    animation: none;
+    opacity: 0.35;
+  }
+
+  .github-pinned-repo,
+  .github-pinned-arrow,
+  .language-bar span {
+    transition: none;
+  }
+}
 
 
 /* Selected Projects */
@@ -2645,5 +2822,37 @@ button {
   .not-found-home,
   .not-found-projects {
     transition: none;
+  }
+}
+
+
+
+/* =========================================
+   GitHub Snake Animation
+========================================= */
+
+.activity-grid {
+  position: relative;
+  isolation: isolate;
+}
+
+.github-snake-overlay {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.github-snake-overlay circle {
+  transform-box: fill-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .github-snake-overlay {
+    display: none;
   }
 }
