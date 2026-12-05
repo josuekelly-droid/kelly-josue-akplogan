@@ -86,6 +86,26 @@
   }
 },
 
+
+"ProjectsPage": {
+  "metaTitle": "Projets | Josue Kelly Akplogan",
+  "metaDescription": "Découvrez une sélection de projets numériques, plateformes web et expériences produits conçus et développés par Josue Kelly Akplogan.",
+  "back": "Retour à l'accueil",
+  "label": "PORTFOLIO · SÉLECTION DE PROJETS",
+  "heading": "Du concept au produit.",
+  "description": "Une sélection de projets numériques explorant le développement logiciel, l'ingénierie produit et la création d'expériences web.",
+  "allProjects": "TOUS LES PROJETS",
+  "projectCount": "{count} PROJETS",
+  "viewProject": "Voir le projet",
+  "viewRepository": "Voir le dépôt",
+  "availableSoon": "Étude de cas à venir",
+  "aria": {
+    "liveProject": "Voir le projet {name}",
+    "repository": "Voir le dépôt GitHub de {name}"
+  }
+},
+
+
 "Stack": {
   "label": "03 — EXPERTISE TECHNIQUE",
   "heading": "Ma Stack",
@@ -183,6 +203,8 @@
   "location": "Conçu et développé avec soin · Bénin · GMT+1",
   "backToTop": "Retour en haut"
 }
+
+
 }
 
 

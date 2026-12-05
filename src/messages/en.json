@@ -86,6 +86,26 @@
   }
 },
 
+
+"ProjectsPage": {
+  "metaTitle": "Projects | Josue Kelly Akplogan",
+  "metaDescription": "Explore selected digital products, web platforms and product experiences designed and developed by Josue Kelly Akplogan.",
+  "back": "Back to home",
+  "label": "PORTFOLIO · SELECTED WORK",
+  "heading": "From concept to product.",
+  "description": "A selection of digital projects exploring software development, product engineering and the creation of web experiences.",
+  "allProjects": "ALL PROJECTS",
+  "projectCount": "{count} PROJECTS",
+  "viewProject": "View project",
+  "viewRepository": "View repository",
+  "availableSoon": "Case study coming soon",
+  "aria": {
+    "liveProject": "View the {name} live project",
+    "repository": "View the {name} GitHub repository"
+  }
+},
+
+
 "Stack": {
   "label": "03 — TECHNICAL EXPERTISE",
   "heading": "My Stack",

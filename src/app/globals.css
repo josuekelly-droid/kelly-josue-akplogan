@@ -1116,7 +1116,10 @@ button {
 }
 
 
-/* Selected Projects */
+
+/* ========================================
+   SELECTED PROJECTS
+======================================== */
 
 .projects-section {
   width: min(1120px, calc(100% - 64px));
@@ -1153,7 +1156,7 @@ button {
   gap: 9px;
   color: var(--accent);
   font-size: 12px;
-  transition: gap 0.2s ease;
+  transition: gap 0.25s ease, color 0.25s ease;
 }
 
 .projects-all-link:hover,
@@ -1174,6 +1177,9 @@ button {
 
 .project-image-link {
   display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
 }
 
 .project-image {
@@ -1187,9 +1193,10 @@ button {
 }
 
 .project-image img {
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  object-fit: contain;
+  object-position: center;
+  padding: 12px;
+  transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .project-card:hover .project-image img {
@@ -1198,23 +1205,19 @@ button {
 
 .project-image-overlay {
   position: absolute;
-  right: 16px;
-  bottom: 16px;
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--canvas);
-  color: var(--text);
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.22);
+  color: #fff;
   opacity: 0;
-  transform: translateY(6px);
-  transition: all 0.25s ease;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
 }
 
 .project-card:hover .project-image-overlay {
   opacity: 1;
-  transform: translateY(0);
 }
 
 .project-info {
@@ -1259,12 +1262,18 @@ button {
   border: 1px solid var(--border);
   border-radius: 50%;
   color: var(--muted);
-  transition: all 0.2s ease;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
 }
 
 .project-github:hover {
   color: var(--accent);
   border-color: var(--accent);
+  background: var(--surface);
+  transform: translateY(-2px);
 }
 
 .project-info > p {
@@ -1276,11 +1285,66 @@ button {
   line-height: 1.8;
 }
 
-.project-link {
-  margin-top: 18px;
-  padding-bottom: 5px;
-  border-bottom: 1px solid var(--border);
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
 }
+
+.project-live-link,
+.project-repo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 0 15px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.project-live-link {
+  background: var(--accent);
+  color: #fff;
+}
+
+.project-live-link:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+}
+
+.project-repo-link {
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.project-repo-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Focus clavier */
+
+.project-image-link:focus-visible,
+.project-github:focus-visible,
+.project-link:focus-visible,
+.projects-all-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Tablette et mobile */
 
 @media (max-width: 768px) {
   .projects-section {
@@ -1305,56 +1369,8 @@ button {
   }
 
   .project-image-overlay {
-    opacity: 1;
-    transform: none;
+    opacity: 0;
   }
-}
-
-
-
-/* PROJECT ACTIONS */
-
-.project-actions {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.project-live-link,
-.project-repo-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  min-height: 40px;
-  padding: 0 15px;
-  border-radius: 6px;
-  font-size: 11px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.2s ease;
-}
-
-.project-live-link {
-  background: var(--accent);
-  color: #fff;
-}
-
-.project-live-link:hover {
-  opacity: 0.85;
-  transform: translateY(-2px);
-}
-
-.project-repo-link {
-  border: 1px solid var(--border);
-  color: var(--text);
-}
-
-.project-repo-link:hover {
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 @media (max-width: 480px) {
@@ -1369,53 +1385,18 @@ button {
   }
 }
 
+/* Réduction des animations */
 
-
-/* PROJECT IMAGES */
-
-.project-image-link {
-  display: block;
-  width: 100%;
-  overflow: hidden;
-  border-radius: 10px;
+@media (prefers-reduced-motion: reduce) {
+  .project-image img,
+  .project-image-overlay,
+  .project-github,
+  .project-link,
+  .projects-all-link {
+    transition: none;
+  }
 }
 
-.project-image {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: var(--surface);
-  border-radius: 10px;
-}
-
-.project-image img {
-  object-fit: contain;
-  object-position: center;
-  padding: 12px;
-  transition: transform 0.4s ease;
-}
-
-.project-image-link:hover .project-image img {
-  transform: scale(1.025);
-}
-
-.project-image-overlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(0, 0, 0, 0.25);
-  color: white;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-}
-
-.project-image-link:hover .project-image-overlay {
-  opacity: 1;
-}
 
 
 /* STACK SECTION */
