@@ -31,6 +31,7 @@ export async function Stack() {
         "Node.js",
         "Python",
         "PHP",
+        "Railway",
         "PostgreSQL",
         "REST API",
         "Express.js",
