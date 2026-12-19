@@ -33,6 +33,7 @@ export async function Stack() {
         "PHP",
         "PostgreSQL",
         "REST API",
+        "Express.js",
         "Prisma",
       ],
     },
