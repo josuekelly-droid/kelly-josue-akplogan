@@ -63,6 +63,11 @@
     "repository": "Dépôt GitHub de {name}"
   },
   "items": {
+    "benelyo": {
+      "category": "PLATEFORME FINANCIÈRE",
+      "description": "BENELYO est une plateforme web permettant aux résidents Européens d'envoyer de l'argent à des bénéficiaires au Bénin.",
+      "imageAlt": "Interface du projet Benelyo"
+    },
     "luxstay": {
       "category": "PLATEFORME IMMOBILIÈRE",
       "description": "Une plateforme immobilière numérique conçue pour simplifier la recherche de biens et rendre l'expérience locative plus accessible.",

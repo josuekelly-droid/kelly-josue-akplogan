@@ -63,6 +63,12 @@
     "repository": "GitHub repository for {name}"
   },
   "items": {
+    "items": {
+    "benelyo": {
+      "category": "FINANCIAL PLATFORM",
+      "description": "BENELYO is a web platform that allows European residents to send money to beneficiaries in Benin.",
+      "imageAlt": "Benelyo project interface"
+    },
     "luxstay": {
       "category": "REAL ESTATE PLATFORM",
       "description": "A digital real estate platform designed to simplify property discovery and create a more accessible rental experience.",
@@ -202,5 +208,6 @@
   "about": "About",
   "location": "Designed & built with care · Benin · GMT+1",
   "backToTop": "Back to top"
+}
 }
 }

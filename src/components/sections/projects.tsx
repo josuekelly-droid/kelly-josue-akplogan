@@ -9,6 +9,15 @@ export async function Projects() {
   const projects = [
     {
       number: "01",
+      key: "benelyo",
+      name: "Benelyo",
+      image: "/projects/benelyo.png",
+      liveUrl: "https://benelyo.vercel/app",
+      repository: "https://github.com/josuekelly-droid/BENELYO",
+      featured: true,
+    },
+    {
+      number: "02",
       key: "luxstay",
       name: "LuxStay",
       image: "/projects/luxstay.png",
@@ -17,7 +26,7 @@ export async function Projects() {
       featured: true,
     },
     {
-      number: "02",
+      number: "03",
       key: "cryptoelectro",
       name: "CryptoElectro AU",
       image: "/projects/cryptoelectro-au.png",
@@ -26,7 +35,7 @@ export async function Projects() {
       featured: true,
     },
     {
-      number: "03",
+      number: "04",
       key: "pmOsonsOser",
       name: "PM Osons Oser",
       image: "/projects/pm-osons-oser.png",
@@ -35,7 +44,7 @@ export async function Projects() {
       featured: false,
     },
     {
-      number: "04",
+      number: "05",
       key: "tradingea",
       name: "TradingEA",
       image: "/projects/tradingea.png",
